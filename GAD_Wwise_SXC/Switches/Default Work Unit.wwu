@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{20CE888C-92DB-4598-98B8-B757ECCA239E}" SchemaVersion="123">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{20CE888C-92DB-4598-98B8-B757ECCA239E}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="ShoeType" ID="{3E42A847-8962-473A-9630-652A2C37C387}">
+					<ChildrenList>
+						<Switch Name="Highheel" ID="{2D379D2F-30F8-4674-8FA1-799ED6DC09F0}"/>
+						<Switch Name="Sneaker" ID="{BE5DDB50-9BC0-451B-9DEE-7E876075DC81}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="Material" ID="{6A40D76F-C793-4B11-B0B8-1A10AE8EC13D}">
+					<ChildrenList>
+						<Switch Name="Dirt" ID="{0A35E33D-9833-4ABB-8B68-4632D17EA60C}"/>
+						<Switch Name="Grass" ID="{E61CB97F-E56E-40B3-9A92-C344A3DE30EC}"/>
+						<Switch Name="Rock" ID="{964947B7-C606-499B-9CE0-4BB0233A8AAD}"/>
+						<Switch Name="Wood" ID="{DA3557BA-60C3-4083-9B14-517495345C5F}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

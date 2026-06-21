@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{51E58552-6E56-4600-B247-7F20BF5A63AB}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{51E58552-6E56-4600-B247-7F20BF5A63AB}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_OBJ_Campfire_Burn" ID="{A618CD27-2D00-4690-B08D-3B3D094C8954}">
+					<ChildrenList>
+						<Action Name="" ID="{04BD2F75-CA9B-401B-8683-DA8CC37779F9}" ShortID="913252024">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="OBJ_Campfire_Burn" ID="{C385A0A6-2F35-4252-94FC-774ABA6FC73A}" WorkUnitID="{873F5457-2F08-4B44-B784-BB5362175CE5}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_AMB_2D_EXT_GEN" ID="{CF12F477-853B-4B65-9964-95F2394A9622}">
+					<ChildrenList>
+						<Action Name="" ID="{D6F4C364-A019-4B18-99C4-FF5A960F90AC}" ShortID="82570094">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="AMB_2D_EXT_GEN" ID="{4A3EABE9-2196-410D-95EC-07E52E8FDF9D}" WorkUnitID="{0E90D20D-B903-467C-81F7-C3627A571737}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Foley_FS_Run" ID="{BEA0E8B9-0A3A-450F-B146-A62EE8A65650}">
+					<ChildrenList>
+						<Action Name="" ID="{A8D3406D-2EF0-442D-9323-76C77CEDFFB6}" ShortID="785680833">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Foley_FS_Run" ID="{5ECCA5E5-194F-462B-9EA2-53289614FB9D}" WorkUnitID="{2515E96D-C473-4BB4-9185-3918D2384C8F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "4007879093",
+    "Type": "Bus",
+    "GUID": "{2F385873-2040-4610-B26C-2B9B035BDCFF}",
+    "Language": "SFX",
+    "Hash": "{1635EC00-A381-FEAE-A15B-12C817EC7271}",
+    "ObjectPath": "Reverb_In",
+    "ShortName": "Reverb_In",
+    "Path": "Bus/Reverb_In.bnk",
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "3164629247",
+       "Name": "Holy",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Cathedrals\\Holy",
+       "GUID": "{CC7B8638-C670-4AD5-B3FB-331EA81037F6}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "4007879093",
+      "Name": "Reverb_In",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverb\\Reverb_In",
+      "GUID": "{2F385873-2040-4610-B26C-2B9B035BDCFF}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3164629247"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{29721146-517D-B8FF-C110-F5ADC01389A9}"
+ }
+}
